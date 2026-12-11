@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <form class="form">
+      <fieldset class="form-group">
+        <legend>Ваши личные данные</legend>
+        <label for="name" class="label">
+          Ваше имя
+          <input
+            id="name"
+            class="input"
+            type="text"
+            placeholder="имя"
+            inputmode="name"
+            name="name"
+            required
+          />
+        </label>
+        <label for="age" class="label">
+          Ваш Возраст
+          <input
+            id="age"
+            type="number"
+            placeholder="полных лет"
+            inputmode="numeric"
+            name="age"
+            required
+          />
+        </label>
+        <label for="phone" class="label">
+          Ваш номер телефона
+          <input
+            id="phone"
+            type="tel"
+            placeholder="ваш номер"
+            inputmode="numeric"
+            name="phone"
+            required
+          />
+        </label>
+        <label for="mail" class="label"
+          >Ваша почта
+          <input
+            id="mail"
+            type="email"
+            placeholder="ваша почта"
+            name="email"
+            required
+          />
+        </label>
+        <label> Почему выбрали нас </label>
+        <textarea
+          id="message"
+          class="textarea"
+          name="message"
+          placeholder="Подробности"
+          required
+        ></textarea>
+        <label class="label">
+          <input type="checkbox" name="checkbox" required />Согласен с условиями
+        </label>
+        <label>
+          <button class="button">Отправить</button>
+        </label>
+      </fieldset>
+    </form>
+  </body>
+</html>
